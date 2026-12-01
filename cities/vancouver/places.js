@@ -93,7 +93,7 @@ const places = [
     lat: 49.28238, lng: -123.10453, approx: false,
     notes: "You guessed it. Amazing pan style pizza and good wines." },
   { name: "Autostrada Osteria", category: "restaurant", neighborhood: "Vancouver House",
-    lat: 49.2749, lng: -123.13115, approx: true,
+    lat: 49.27439, lng: -123.13099, approx: false,
     notes: "Slightly more upscale Italian place but not maxed out fancy. Interesting location below a very peculiar building. If you find yourself walking around Yaletown it’s doable to just walk here coming from the waterfront." },
   { name: "Au Petit Comptoir", category: "restaurant", neighborhood: "Vancouver House",
     lat: 49.27460, lng: -123.13084, approx: false,
