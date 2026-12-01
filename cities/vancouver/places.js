@@ -117,7 +117,7 @@ const places = [
     lat: 49.24572, lng: -123.0943, approx: false,
     notes: "Very cozy place. Small and a bit isolated so more of a “we are close by” than a destination place. Vintage silverware, curated grocery items and tasty coffee shop food also make it a good place for a lighter lunch." },
   { name: "La Fabrique St. George", category: "restaurant", neighborhood: "Mount Pleasant",
-    lat: 49.2600, lng: -123.0938, approx: true,
+    lat: 49.26483, lng: -123.10463, approx: false,
     notes: "Natural wines place. Bougie, located in a trendy part of the neighborhood. Worth it if you like wine, not worth it otherwise." },
   { name: "Nuba", category: "restaurant", neighborhood: "Kitsilano",
     lat: 49.26403, lng: -123.17452, approx: false,
