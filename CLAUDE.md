@@ -36,7 +36,7 @@ An interactive map page powered by Leaflet.js (loaded from CDN) with CartoDB lig
 ### Vancouver guide (`/cities/vancouver`)
 A Leaflet map of recommended places, reusing `/style.css` and `/swimming.css` (header, popup theme) via `class="swimming-page city-page"`. Self-contained files live in the folder:
 
-- `cities/vancouver/places.js` — data: `categories` (key → label + pin color), `neighborhoods` (notes per neighborhood), and `places[]` (`name`, `category`, `neighborhood`, `lat`, `lng`, `approx`, `notes`). `approx: true` marks hand-placed coordinates that still need checking.
+- `cities/vancouver/places.js` — data: `categories` (key → label + pin color), `neighborhoods` (notes per neighborhood), and `places[]` (`name`, `category`, `neighborhood`, `lat`, `lng`, `approx`, `notes`). `approx: true` marks places not found in OpenStreetMap, placed by hand.
 - `cities/vancouver/vancouver.js` — one `L.layerGroup` per category; filter chips toggle layers. Popups open on hover for mouse devices and on tap for touch devices.
 - `cities/vancouver/vancouver.css` — filter chips, colored round pins, popup notes, mobile tweaks (`100dvh`, smaller header under 600px).
 
