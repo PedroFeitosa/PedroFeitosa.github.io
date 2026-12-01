@@ -23,7 +23,7 @@ python3 -m http.server 8000
 - `script.js` — placeholder; currently only a `console.log`
 
 ### Open Water Map (`/lakes/can-i-swim`)
-An interactive map page powered by Leaflet.js (loaded from CDN) with CartoDB light tiles (no API key required).
+An interactive map page powered by Leaflet.js (loaded from CDN) with OpenStreetMap tiles (no API key required; greyed out via a CSS filter on `.leaflet-tile-pane` in `swimming.css`). CARTO basemaps were dropped because they now require an API key.
 
 - `lakes/can-i-swim/index.html` — map page shell; overrides body layout via `class="swimming-page"` on `<body>`; uses absolute paths (`/style.css`, `/swimming.css`, `/swimming.js`) so assets resolve correctly from the subdirectory
 - `swimming.css` — layout overrides for the map page, Leaflet popup/marker theme overrides, popup content styles

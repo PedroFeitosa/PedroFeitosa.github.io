@@ -139,3 +139,9 @@ body.swimming-page {
   opacity: 0.35;
   letter-spacing: 0.04em;
 }
+
+/* ── Basemap ── OSM tiles are colourful; mute them to fit the beige palette. */
+
+.leaflet-tile-pane {
+  filter: grayscale(1) contrast(0.85) brightness(1.08);
+}
