@@ -33,6 +33,13 @@ An interactive map page powered by Leaflet.js (loaded from CDN) with CartoDB lig
 
 **Leaflet integration notes:** Custom markers use `L.divIcon` with `className: "swim-marker-wrap"` (transparent wrapper) wrapping a styled `.swim-marker` div. Popup styles override Leaflet defaults to match the dark palette — see the `/* Leaflet popup overrides */` block in `swimming.css`. The map view auto-fits all marker bounds on load via `map.fitBounds`.
 
+### Vancouver guide (`/cities/vancouver`)
+A Leaflet map of recommended places, reusing `/style.css` and `/swimming.css` (header, popup theme) via `class="swimming-page city-page"`. Self-contained files live in the folder:
+
+- `cities/vancouver/places.js` — data: `categories` (key → label + pin color), `neighborhoods` (notes per neighborhood), and `places[]` (`name`, `category`, `neighborhood`, `lat`, `lng`, `approx`, `notes`). `approx: true` marks hand-placed coordinates that still need checking.
+- `cities/vancouver/vancouver.js` — one `L.layerGroup` per category; filter chips toggle layers. Popups open on hover for mouse devices and on tap for touch devices.
+- `cities/vancouver/vancouver.css` — filter chips, colored round pins, popup notes, mobile tweaks (`100dvh`, smaller header under 600px).
+
 ## Design Conventions
 
 **Color palette:**
