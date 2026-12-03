@@ -18,7 +18,7 @@ python3 -m http.server 8000
 ## Architecture
 
 ### Main landing page
-- `index.html` — structure and inline SVG social icons; links to `swimming.html`
+- `index.html` — structure and inline SVG social icons; `.map-links` row links to the Open Water Map and the Vancouver guide
 - `style.css` — all styling shared across pages (no external CSS libraries)
 - `script.js` — placeholder; currently only a `console.log`
 
